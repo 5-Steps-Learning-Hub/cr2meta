@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use cr2meta in your research, please cite the software tool article and the reserved pre-publication Zenodo software deposit (DOI 10.5281/zenodo.25071665, cr2meta_v1.0.0.zip, activated immediately prior to journal submission)."
+title: "cr2meta: Small-sample CR2 bias-reduced linearization, Satterthwaite degrees of freedom, and correlated-and-hierarchical effects meta-regression in Python and Base R"
+version: "1.0.0"
+doi: "10.5281/zenodo.25071665"
+date-released: "2026-12-11"
+url: "https://doi.org/10.5281/zenodo.25071665"
+repository-code: "https://github.com/5-Steps-Learning-Hub/cr2meta"
+license: MIT
+authors:
+  - family-names: "Kuznetsov"
+    given-names: "Alexander"
+    email: "alex@5steps.edu.sg"
+    affiliation: "Center for Educational and Psychological Assessment (CEPA), 5 Steps Academy Private Limited, 143 East Coast Road, Singapore, 428833, Singapore"
+    orcid: "https://orcid.org/0009-0002-6652-3544"
+keywords:
+  - cluster-robust variance estimation
+  - meta-analysis
+  - meta-regression
+  - bias-reduced linearization
+  - Satterthwaite degrees of freedom
+  - correlated and hierarchical effects
+  - Python
+  - R

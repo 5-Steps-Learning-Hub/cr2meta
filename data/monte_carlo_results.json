@@ -1,0 +1,362 @@
+{
+  "seed": 20261211,
+  "n_reps_per_cell": 2000,
+  "j_grid": [
+    10,
+    15,
+    25,
+    40
+  ],
+  "rho_true": 0.7,
+  "rho_working": 0.5,
+  "tau2_true": 0.08,
+  "omega2_true": 0.04,
+  "alpha": 0.05,
+  "exact_binomial_95_band_type1": [
+    0.0405,
+    0.06
+  ],
+  "exact_binomial_95_band_coverage": [
+    0.94,
+    0.9595
+  ],
+  "elapsed_seconds": 5960.693,
+  "cells": [
+    {
+      "J": 10,
+      "N": 32,
+      "n_reps": 2000,
+      "n_reml_converged": 2000,
+      "n_valid_single": 2000,
+      "n_undefined_single": 0,
+      "n_valid_ahz": 2000,
+      "n_undefined_ahz": 0,
+      "rho_true": 0.7,
+      "rho_working": 0.5,
+      "tau2_true": 0.08,
+      "omega2_true": 0.04,
+      "mean_tau2_hat": 0.096983,
+      "mean_omega2_hat": 0.027239,
+      "emp_sd_beta1": 0.129345,
+      "naive_df_j_minus_p": 7,
+      "df_satt_median": 2.0778,
+      "df_satt_iqr_25": 1.5978,
+      "df_satt_iqr_75": 3.0072,
+      "prop_df_satt_lt_4": 0.901,
+      "cr2_conditional_by_df_flag": {
+        "n_df_lt_4": 1802,
+        "type1_when_df_lt_4": 0.013873,
+        "n_df_ge_4": 198,
+        "type1_when_df_ge_4": 0.060606
+      },
+      "methods": {
+        "Naive_REML_z": {
+          "n_valid": 2000,
+          "n_rejected": 144,
+          "type1_error": 0.072,
+          "coverage_95": 0.928,
+          "mcse_type1": 0.00578,
+          "mean_ci_width": 0.505121,
+          "rms_se": 0.132803,
+          "se_to_emp_sd_ratio": 1.026735
+        },
+        "CR0_z": {
+          "n_valid": 2000,
+          "n_rejected": 515,
+          "type1_error": 0.2575,
+          "coverage_95": 0.7425,
+          "mcse_type1": 0.009777,
+          "mean_ci_width": 0.335414,
+          "rms_se": 0.093223,
+          "se_to_emp_sd_ratio": 0.720734
+        },
+        "CR1_t_Jp": {
+          "n_valid": 2000,
+          "n_rejected": 343,
+          "type1_error": 0.1715,
+          "coverage_95": 0.8285,
+          "mcse_type1": 0.008429,
+          "mean_ci_width": 0.426553,
+          "rms_se": 0.098266,
+          "se_to_emp_sd_ratio": 0.759721
+        },
+        "CR2_t_Satt": {
+          "n_valid": 2000,
+          "n_rejected": 37,
+          "type1_error": 0.0185,
+          "coverage_95": 0.9815,
+          "mcse_type1": 0.003013,
+          "mean_ci_width": 1.081691,
+          "rms_se": 0.134188,
+          "se_to_emp_sd_ratio": 1.037449
+        }
+      },
+      "obs_level_cov_type1": {
+        "n_valid": 2000,
+        "between_study_ss_fraction_median": 0.279988,
+        "CR0_z": 0.1645,
+        "CR2_t_Satt": 0.0415
+      },
+      "joint_2df_omnibus": {
+        "n_valid_ahz": 2000,
+        "n_undefined_ahz": 0,
+        "CR0_chi2_type1": 0.3345,
+        "CR1_F_Jp_type1": 0.1945,
+        "CR2_AHZ_type1": 0.012,
+        "eta_ahz_median": 2.4732
+      }
+    },
+    {
+      "J": 15,
+      "N": 48,
+      "n_reps": 2000,
+      "n_reml_converged": 2000,
+      "n_valid_single": 2000,
+      "n_undefined_single": 0,
+      "n_valid_ahz": 2000,
+      "n_undefined_ahz": 0,
+      "rho_true": 0.7,
+      "rho_working": 0.5,
+      "tau2_true": 0.08,
+      "omega2_true": 0.04,
+      "mean_tau2_hat": 0.092959,
+      "mean_omega2_hat": 0.027687,
+      "emp_sd_beta1": 0.108702,
+      "naive_df_j_minus_p": 12,
+      "df_satt_median": 2.3441,
+      "df_satt_iqr_25": 1.6466,
+      "df_satt_iqr_75": 3.5638,
+      "prop_df_satt_lt_4": 0.805,
+      "cr2_conditional_by_df_flag": {
+        "n_df_lt_4": 1610,
+        "type1_when_df_lt_4": 0.014286,
+        "n_df_ge_4": 390,
+        "type1_when_df_ge_4": 0.04359
+      },
+      "methods": {
+        "Naive_REML_z": {
+          "n_valid": 2000,
+          "n_rejected": 167,
+          "type1_error": 0.0835,
+          "coverage_95": 0.9165,
+          "mcse_type1": 0.006186,
+          "mean_ci_width": 0.402666,
+          "rms_se": 0.104887,
+          "se_to_emp_sd_ratio": 0.964907
+        },
+        "CR0_z": {
+          "n_valid": 2000,
+          "n_rejected": 499,
+          "type1_error": 0.2495,
+          "coverage_95": 0.7505,
+          "mcse_type1": 0.009676,
+          "mean_ci_width": 0.28339,
+          "rms_se": 0.077759,
+          "se_to_emp_sd_ratio": 0.715341
+        },
+        "CR1_t_Jp": {
+          "n_valid": 2000,
+          "n_rejected": 396,
+          "type1_error": 0.198,
+          "coverage_95": 0.802,
+          "mcse_type1": 0.008911,
+          "mean_ci_width": 0.32609,
+          "rms_se": 0.080488,
+          "se_to_emp_sd_ratio": 0.740449
+        },
+        "CR2_t_Satt": {
+          "n_valid": 2000,
+          "n_rejected": 40,
+          "type1_error": 0.02,
+          "coverage_95": 0.98,
+          "mcse_type1": 0.00313,
+          "mean_ci_width": 0.797512,
+          "rms_se": 0.104336,
+          "se_to_emp_sd_ratio": 0.959832
+        }
+      },
+      "obs_level_cov_type1": {
+        "n_valid": 2000,
+        "between_study_ss_fraction_median": 0.291853,
+        "CR0_z": 0.111,
+        "CR2_t_Satt": 0.0415
+      },
+      "joint_2df_omnibus": {
+        "n_valid_ahz": 2000,
+        "n_undefined_ahz": 0,
+        "CR0_chi2_type1": 0.2845,
+        "CR1_F_Jp_type1": 0.201,
+        "CR2_AHZ_type1": 0.0165,
+        "eta_ahz_median": 3.4176
+      }
+    },
+    {
+      "J": 25,
+      "N": 80,
+      "n_reps": 2000,
+      "n_reml_converged": 2000,
+      "n_valid_single": 2000,
+      "n_undefined_single": 0,
+      "n_valid_ahz": 2000,
+      "n_undefined_ahz": 0,
+      "rho_true": 0.7,
+      "rho_working": 0.5,
+      "tau2_true": 0.08,
+      "omega2_true": 0.04,
+      "mean_tau2_hat": 0.092602,
+      "mean_omega2_hat": 0.02739,
+      "emp_sd_beta1": 0.080019,
+      "naive_df_j_minus_p": 22,
+      "df_satt_median": 2.7195,
+      "df_satt_iqr_25": 1.7812,
+      "df_satt_iqr_75": 4.2446,
+      "prop_df_satt_lt_4": 0.7245,
+      "cr2_conditional_by_df_flag": {
+        "n_df_lt_4": 1449,
+        "type1_when_df_lt_4": 0.011042,
+        "n_df_ge_4": 551,
+        "type1_when_df_ge_4": 0.030853
+      },
+      "methods": {
+        "Naive_REML_z": {
+          "n_valid": 2000,
+          "n_rejected": 135,
+          "type1_error": 0.0675,
+          "coverage_95": 0.9325,
+          "mcse_type1": 0.00561,
+          "mean_ci_width": 0.309055,
+          "rms_se": 0.079829,
+          "se_to_emp_sd_ratio": 0.997629
+        },
+        "CR0_z": {
+          "n_valid": 2000,
+          "n_rejected": 384,
+          "type1_error": 0.192,
+          "coverage_95": 0.808,
+          "mcse_type1": 0.008807,
+          "mean_ci_width": 0.229363,
+          "rms_se": 0.062245,
+          "se_to_emp_sd_ratio": 0.77788
+        },
+        "CR1_t_Jp": {
+          "n_valid": 2000,
+          "n_rejected": 350,
+          "type1_error": 0.175,
+          "coverage_95": 0.825,
+          "mcse_type1": 0.008496,
+          "mean_ci_width": 0.247698,
+          "rms_se": 0.063528,
+          "se_to_emp_sd_ratio": 0.79392
+        },
+        "CR2_t_Satt": {
+          "n_valid": 2000,
+          "n_rejected": 33,
+          "type1_error": 0.0165,
+          "coverage_95": 0.9835,
+          "mcse_type1": 0.002848,
+          "mean_ci_width": 0.586708,
+          "rms_se": 0.080053,
+          "se_to_emp_sd_ratio": 1.000429
+        }
+      },
+      "obs_level_cov_type1": {
+        "n_valid": 2000,
+        "between_study_ss_fraction_median": 0.300556,
+        "CR0_z": 0.088,
+        "CR2_t_Satt": 0.0465
+      },
+      "joint_2df_omnibus": {
+        "n_valid_ahz": 2000,
+        "n_undefined_ahz": 0,
+        "CR0_chi2_type1": 0.2205,
+        "CR1_F_Jp_type1": 0.167,
+        "CR2_AHZ_type1": 0.0215,
+        "eta_ahz_median": 4.836
+      }
+    },
+    {
+      "J": 40,
+      "N": 128,
+      "n_reps": 2000,
+      "n_reml_converged": 2000,
+      "n_valid_single": 2000,
+      "n_undefined_single": 0,
+      "n_valid_ahz": 2000,
+      "n_undefined_ahz": 0,
+      "rho_true": 0.7,
+      "rho_working": 0.5,
+      "tau2_true": 0.08,
+      "omega2_true": 0.04,
+      "mean_tau2_hat": 0.093595,
+      "mean_omega2_hat": 0.027455,
+      "emp_sd_beta1": 0.062616,
+      "naive_df_j_minus_p": 37,
+      "df_satt_median": 3.4279,
+      "df_satt_iqr_25": 2.1874,
+      "df_satt_iqr_75": 5.2143,
+      "prop_df_satt_lt_4": 0.5835,
+      "cr2_conditional_by_df_flag": {
+        "n_df_lt_4": 1167,
+        "type1_when_df_lt_4": 0.015424,
+        "n_df_ge_4": 833,
+        "type1_when_df_ge_4": 0.033613
+      },
+      "methods": {
+        "Naive_REML_z": {
+          "n_valid": 2000,
+          "n_rejected": 114,
+          "type1_error": 0.057,
+          "coverage_95": 0.943,
+          "mcse_type1": 0.005184,
+          "mean_ci_width": 0.24426,
+          "rms_se": 0.062805,
+          "se_to_emp_sd_ratio": 1.003019
+        },
+        "CR0_z": {
+          "n_valid": 2000,
+          "n_rejected": 322,
+          "type1_error": 0.161,
+          "coverage_95": 0.839,
+          "mcse_type1": 0.008218,
+          "mean_ci_width": 0.194204,
+          "rms_se": 0.05223,
+          "se_to_emp_sd_ratio": 0.834128
+        },
+        "CR1_t_Jp": {
+          "n_valid": 2000,
+          "n_rejected": 294,
+          "type1_error": 0.147,
+          "coverage_95": 0.853,
+          "mcse_type1": 0.007918,
+          "mean_ci_width": 0.203324,
+          "rms_se": 0.052895,
+          "se_to_emp_sd_ratio": 0.844754
+        },
+        "CR2_t_Satt": {
+          "n_valid": 2000,
+          "n_rejected": 46,
+          "type1_error": 0.023,
+          "coverage_95": 0.977,
+          "mcse_type1": 0.003352,
+          "mean_ci_width": 0.41834,
+          "rms_se": 0.063649,
+          "se_to_emp_sd_ratio": 1.016497
+        }
+      },
+      "obs_level_cov_type1": {
+        "n_valid": 2000,
+        "between_study_ss_fraction_median": 0.305411,
+        "CR0_z": 0.0695,
+        "CR2_t_Satt": 0.042
+      },
+      "joint_2df_omnibus": {
+        "n_valid_ahz": 2000,
+        "n_undefined_ahz": 0,
+        "CR0_chi2_type1": 0.1645,
+        "CR1_F_Jp_type1": 0.1335,
+        "CR2_AHZ_type1": 0.0255,
+        "eta_ahz_median": 6.9307
+      }
+    }
+  ]
+}

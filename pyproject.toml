@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=64.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cr2meta"
+version = "1.0.0"
+description = "Small-sample CR2 bias-reduced linearization, Satterthwaite degrees of freedom, and correlated-and-hierarchical effects meta-regression"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Alexander Kuznetsov", email = "alex@5steps.edu.sg"}
+]
+keywords = [
+    "meta-analysis",
+    "meta-regression",
+    "cluster-robust variance estimation",
+    "bias-reduced linearization",
+    "CR2",
+    "Satterthwaite degrees of freedom",
+    "correlated and hierarchical effects"
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Medical Science Apps."
+]
+dependencies = [
+    "numpy>=1.22",
+    "scipy>=1.8"
+]
+
+[project.optional-dependencies]
+test = [
+    "python-docx>=0.8.11"
+]
+publication = [
+    "python-docx>=0.8.11",
+    "matplotlib>=3.5",
+    "Pillow>=9.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/5-Steps-Learning-Hub/cr2meta"
+Repository = "https://github.com/5-Steps-Learning-Hub/cr2meta"
+Archive = "https://doi.org/10.5281/zenodo.25071665"
+Institution = "https://5steps.edu.sg/"
+
+[project.scripts]
+cr2meta = "cr2meta.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
